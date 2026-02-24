@@ -1,0 +1,1877 @@
+LINUX 
+Linux is a free, open source operating system, released under the GNU General Public License (GPL). Anyone can run, study, modify, and redistribute the source code, or even sell copies of their modified code, as long as they do so under the same license.  
+  
+Linux is an open-source operating system. This OS is supported on several computer platforms and includes multiple software features that handle computer resources, and allow you to do tasks.  
+  
+It is used in web servers, workstations, and PCs. Many business applications are accessible on it. Linux and Unix are both operating systems that are commonly used in enterprise and server environments. While there are some similarities between them, there are also some key differences.  
+  
+Linux is used in the following ways: Server OS for web servers, database servers, file servers, email servers and any other type of shared server. Designed to support high-volume and multithreading applications, Linux is well-suited for all types of server applications. Desktop OS for personal productivity computing.  
+  
+Linux provides a reliable platform for running mission-critical systems. Open-source Linux makes it easy for developers to create custom solutions for their specific needs. 
+ 
+A file system is a structure used by an operating system to organize and manage files on a storage device such as a hard drive, solid state drive (SSD), or USB flash drive. It defines how data is stored, accessed, and organized on the storage device. 
+ 
+The /root directory in Linux is the user folder for the system administrator or root user. Like the Windows C:\Users folder, it has sub-directories for each user containing all the account's data. 
+ 
+The directory at the highest level of hierarchy in a file system is called the root directory. The root directory contains all other folders and files. 
+ 
+The root account in Linux is the superuser account with administrative privileges. It has the highest level of access and control over the system. In short, the root user can execute any command and modify any file on the system. 
+  	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    Linux  
+    --------------  
+Files and Directories  
+--------------------  
+Data  
+-----------  
+Code  
+----------  
+Program  
+-----------  
+Module  
+------------  
+Environment  
+-----------  
+Software  
+--------------  
+Application  
+ 
+ 
+___________________________________________________________________________ 
+ 
+Linux Commands  
+ 
+ 
+ 
+22.	$uname 
+23.	$whoami 
+24.	$who 
+25.	$man 
+26.	$top 
+27.	$df 
+28.	$du 
+29.	$chmod 
+30.	$sudo 
+31.	$su 
+32.	$adduser 
+33.	$groupadd 
+34.	$zip 
+35.	$unzip 
+36.	$more 
+37.	$less 
+38.	$vim 
+39.	$which 
+40.	$kill 
+41.	$ps 
+42.	$ping 
+43.	$grep 
+44. 	$yum 
+45. 	$apt 
+46. 	$wget 
+47. 	$free 
+48. 	$find 
+49.	$nl  
+50.	$uniq 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1.  pwd Demo  
+	pwd - present working directory. It will shows current directory location. Shows the current directory’s path. 
+$pwd 
+ 	 	 
+	      	     DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+                       $ pwd 	        /d/Sailaja 
+ 
+ 
+ 
+ 
+2.ls Demo 
+ 
+	ls- Lists a directory’s content. List of files or directories. 
+$ls  
+$ls –a 
+$ls –lrt 
+$ls –lrt|grep F 
+$ls –lrt  Fi*.pdf 
+ 
+       DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls 
+Docker/  Linux/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt
+total 6 
+drwxr-xr-x 1 DELL 197121   0 Apr  9 18:34 Docker/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:40 Dir01/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:47 Linux/ -rw-r--r-- 1 DELL 197121 125 Apr 11 22:02 Mahathi 
+-rw-r--r-- 1 DELL 197121 343 Apr 12 13:53 Ramesh 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File1.pdf 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File2.txt 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File3.pdf 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File4.jpg 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File5.pdf 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -a 
+./   Dir01/   File1.pdf  File3.pdf  File5.pdf  Mahathi 
+../  Docker/  File2.txt  File4.jpg  Linux/     Ramesh 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt Fi*.pdf 
+-rw-r--r-- 1 DELL 197121 0 Apr 12 17:04 File1.pdf 
+-rw-r--r-- 1 DELL 197121 0 Apr 12 17:04 File3.pdf 
+-rw-r--r-- 1 DELL 197121 0 Apr 12 17:04 File5.pdf 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt|grep F 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File1.pdf 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File2.txt 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File3.pdf 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File4.jpg 
+-rw-r--r-- 1 DELL 197121   0 Apr 12 17:04 File5.pdf 
+ 
+ 
+ 
+ 
+ 
+ 	 	 	 
+ 
+3.touch Demo  
+	touch- Creates a new empty files. We can create multiple files at a time. 
+$touch Mahathi 
+$touch File 2 File3 File4 
+ 	 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ touch Mahathi 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+                        $ ls -lrt 	         total 4 
+        drwxr-xr-x 1 DELL 197121 0 Apr  5 11:55 Linux/         drwxr-xr-x 1 DELL 197121 0 Apr  9 18:34 Docker/ 
+        -rw-r--r-- 1 DELL 197121 0 Apr 10 20:03 Mahathi 
+ 	 	 	 
+	Multiple Files 
+$ touch File2 File3 File4 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+                $ ls -lrt  total 7 
+ 
+ 
+ 
+ 
+ 
+4.echo 
+	Used for inserting data in a file. 
+$echo  	 	 
+	                DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 	 
+                       $ echo "This is Mahathi">>Mahathi 
+ 
+                      DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+      $ cat Mahathi 
+      This is Mahathi 
+ 
+ 
+5. cat Demo:  
+	Cat- we can view, write and combined a file’s content as a standard output. $cat File1 
+$cat –b File1 
+$cat>>File1 
+Add data|press ctrl+s|press ctrl+d 
+$cat –b File1 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ vi Bilvika 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Bilvika 
+My name is Bilvika 
+Iam a beautiful girl 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat –b Bilvika 
+1	My name is Bilvika 
+2	Iam a beautiful girl 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6.vi Demo 
+ 
+	Used to create and insert data in a file. 
+$vi 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ vi Bilvika 
+Press I for Insert 
+My name is Bilvika 
+Iam a beautiful girl 
+Esc :wq----To save 
+ 
+ 
+ 
+ 
+7.mkdir Demo 
+ 
+	Create a new directory or multiple  directory’s 
+$mkdir Dir1 
+$mkdir Dir1/Dir2 
+$mkdir Dir1/Dir2/Dir3 
+$mkdir –p Dir1/Dir4/Dir5/Dir6 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ mkdir Dir1 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 4 
+drwxr-xr-x 1 DELL 197121 0 Apr  5 11:55 Linux/ drwxr-xr-x 1 DELL 197121 0 Apr  9 18:34 Docker/ drwxr-xr-x 1 DELL 197121 0 Apr 10 20:27 Dir1/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ mkdir Dir1/Dir2 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 6 
+drwxr-xr-x 1 DELL 197121   0 Apr  9 18:34 Docker/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:47 Linux/ -rw-r--r-- 1 DELL 197121 125 Apr 11 22:02 Mahathi -rw-r--r-- 1 DELL 197121 343 Apr 12 13:53 Ramesh 
+drwxr-xr-x 1 DELL 197121   0 Apr 12 17:16 Dir1/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cd Dir1 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir1 
+$ ls -lrt 
+total 0 
+drwxr-xr-x 1 DELL 197121 0 Apr 12 17:16 Dir2/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cd Dir1 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir1 
+$ ls 
+Dir1/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir1 
+$ cd Dir1/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir1/Dir1 
+$ ls 
+Dir4/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir1/Dir1 
+$ cd Dir4/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir1/Dir1/Dir4 
+$ ls 
+Dir5/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir1/Dir1/Dir4/Dir5 
+$ ls 
+Dir6/ 
+ 
+ 
+ 
+ 
+8.rm Demo 
+ 
+ Used for removing a file or multiple files at a time. 
+$rm 
+ 	 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 5 drwxr-xr-x 1 DELL 197121  0 Apr  5 11:55 Linux/ drwxr-xr-x 1 DELL 197121  0 Apr  9 18:34 Docker/ -rw-r--r-- 1 DELL 197121 16 Apr 10 20:12 Mahathi 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ rm Mahathi 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 4 
+drwxr-xr-x 1 DELL 197121 0 Apr  5 11:55 Linux/ drwxr-xr-x 1 DELL 197121 0 Apr  9 18:34 Docker/ 
+ 
+ 
+9.cd Demo  
+	Used for changing the Directory in a path 
+$cd 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ pwd 
+/d/Sailaja 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cd ABC 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/ABC 
+$ pwd 
+/d/Sailaja/ABC 
+ 
+ 
+ 
+10. rmdir Demo 
+ 
+	Used for removing Directory or multiple Directory’s at a time. 
+$rmdir ABC 
+$rmdir Dir1 Dir2 Dir3 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+	           $ ls -lrt 	 
+total 4 
+drwxr-xr-x 1 DELL 197121 0 Apr  5 11:55 Linux/ drwxr-xr-x 1 DELL 197121 0 Apr  9 18:34 Docker/ 
+drwxr-xr-x 1 DELL 197121 0 Apr 10 20:33 ABC/ 
+ 	 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ pwd 
+/d/Sailaja 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ rmdir ABC 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 4 
+drwxr-xr-x 1 DELL 197121 0 Apr  5 11:55 Linux/ drwxr-xr-x 1 DELL 197121 0 Apr  9 18:34 Docker/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 6 
+drwxr-xr-x 1 DELL 197121   0 Apr  9 18:34 Docker/ -rw-r--r-- 1 DELL 197121 125 Apr 11 22:02 Mahathi -rw-r--r-- 1 DELL 197121 343 Apr 12 13:53 Ramesh drwxr-xr-x 1 DELL 197121   0 Apr 12 17:31 Linux/ drwxr-xr-x 1 DELL 197121   0 Apr 12 17:41 Dir3/ drwxr-xr-x 1 DELL 197121   0 Apr 12 17:41 Dir2/ drwxr-xr-x 1 DELL 197121   0 Apr 12 17:41 Dir1/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ rmdir Dir1 Dir2 Dir3 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 6 
+drwxr-xr-x 1 DELL 197121   0 Apr  9 18:34 Docker/ -rw-r--r-- 1 DELL 197121 125 Apr 11 22:02 Mahathi -rw-r--r-- 1 DELL 197121 343 Apr 12 13:53 Ramesh drwxr-xr-x 1 DELL 197121   0 Apr 12 17:31 Linux/ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+11. cp Demo 
+ 
+ Copy a file from one directory to other. 
+$cp Bilvika Dir01 
+$cp –r  
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ vi Bilvika 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Bilvika 
+Hello this is Bilvika 
+Iam an Intelligent girl 
+I love playing games 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 5 drwxr-xr-x 1 DELL 197121  0 Apr  5 11:55 Linux/ drwxr-xr-x 1 DELL 197121  0 Apr  9 18:34 Docker/ -rw-r--r-- 1 DELL 197121 72 Apr 10 20:39 Bilvika 
+drwxr-xr-x 1 DELL 197121  0 Apr 10 20:40 Dir01/ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cp Bilvika Dir01 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cd Dir01 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir01 
+$ pwd 
+/d/Sailaja/Dir01 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Dir01 
+            $ ls -lrt total 1 
+-rw-r--r-- 1 DELL 197121 72 Apr 10 20:40 Bilvika 
+ 
+ 
+ 
+ 
+12. mv Demo: 
+ 
+ Move or rename a file name. 
+$mv  
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 5 
+drwxr-xr-x 1 DELL 197121   0 Apr  9 18:34 Docker/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:40 Dir01/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:47 Linux/ -rw-r--r-- 1 DELL 197121 151 Apr 10 20:52 Bhavani 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ mv Bhavani Praveen 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 5 
+drwxr-xr-x 1 DELL 197121   0 Apr  9 18:34 Docker/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:40 Dir01/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:47 Linux/ -rw-r--r-- 1 DELL 197121 151 Apr 10 20:52 Praveen 
+ 
+ 
+ 
+ 
+ 
+13. wc Demo: 
+ 
+ Word Count- It will used for counting purpose To find number of lines, words count and character count in the specific file.  
+$wc  Mahathi 
+         $wc –l Mahathi  
+         $wc –m Mahathi 
+         $wc –w Mahathi 
+ 
+ 
+        DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+        $ vi Mahathi 
+ 
+        DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+        $ cat Mahathi 
+       My name is Mahathi 
+       My favourite colour is Pink 
+       My hobbies are 
+       Painting 
+       Drawing 
+       Dancing 
+       Singing Songs 
+       Playing with my sibling 
+ 
+       DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+       $ wc Mahathi 
+       8  21 125 Mahathi 
+ 
+       DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+       $ wc -l Mahathi 
+       8 Mahathi 
+ 
+       DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+       $ wc -w Mahathi 
+       21 Mahathi 
+ 
+       DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+       $ wc -m Mahathi 
+       125 Mahathi 
+ 
+ 
+ 
+14. head Demo: 
+ 
+	Used to display first part of files. 
+$head Ramesh 
+$head –n  5 Ramesh 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ vi Ramesh 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Ramesh 
+Hello this is Ramesh 
+I	love my daughters 
+Mahathi 
+Bilvika 
+I spend most of my time playing with them 
+They love chocolates like 
+Kitkat 
+Cadbury 
+5Star 
+Munch 
+Dairy Milk 
+Milkybar 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ head Ramesh 
+Hello this is Ramesh 
+I love my daughters 
+Mahathi 
+Bilvika 
+I spend most of my time playing with them 
+They love chocolates like 
+Kitkat 
+Cadbury 
+5Star 
+Munch 
+ 
+ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ head -n5 Ramesh 
+Hello this is Ramesh 
+I love my daughters 
+Mahathi 
+Bilvika 
+I spend most of my time playing with them 
+ 
+ 
+ 
+ 
+15. tail Demo:   
+	Used to display data from the bottom of the file. 
+$tail  
+$tail –n 4  
+ 
+@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Bhavani 
+Hello this is Bhavani 
+Iam working in Thryve 
+My designation is Team Lead 
+I	have 6 years of experience in 
+Health care aaa bbb ccc ddd 
+eee 
+fff 
+ggg 
+hhh 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ tail Bhavani 
+I have 6 years of experience in 
+Health care aaa bbb 
+ccc ddd eee 
+fff 
+ggg 
+hhh 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ tail -n4 Bhavani 
+eee 
+fff 
+ggg hhh 
+ 
+ 
+ 
+16. comm Demo: 
+ 
+ Used to compare common data in files. 
+$comm  
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Bhavani 
+Hello this is Bhavani 
+Iam working in Thryve 
+My designation is Team Lead 
+I have 6 years of experience in 
+Health care aaa 
+bbb ccc ddd eee 
+fff 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Praveen 
+Hello this is Bhavani 
+Iam working in Thryve 
+My designation is Team Lead 
+I have 6 years of experience in 
+Health care 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ comm Bhavani Praveen 
+                Hello this is Bhavani 
+                Iam working in Thryve 
+                My designation is Team Lead 
+                I have 6 years of experience in 
+                Health care aaa 
+bbb ccc ddd eee 
+fff 
+ 
+diff Demo: 
+ 
+ Used to find out the difference in the data in files. 
+$diff  
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Bhavani 
+Hello this is Bhavani 
+Iam working in Thryve 
+My designation is Team Lead 
+I have 6 years of experience in 
+Health care aaa bbb ccc ddd eee 
+fff 
+ggg 
+hhh 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Praveen 
+Hello this is Bhavani 
+Iam working in Thryve 
+My designation is Team Lead 
+I have 6 years of experience in 
+Health care 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ diff Bhavani Praveen 
+6,13d5 
+< aaa 
+< bbb 
+< ccc 
+< ddd 
+< eee 
+< fff 
+< ggg < hhh 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+17. sort Demo: 
+ 
+Used to sort the data in an Ascending or Descending order. 
+$sort  
+$sort –r  
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ cat Hasika 
+Apple 
+Banana 
+Strawberry 
+Orange 
+Grapes 
+Mango 
+Papaya 
+Pineapple 
+Kiwi 
+Watermelon 
+Dragonfruit 
+ 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ sort Hasika 
+ 
+Apple 
+Banana 
+Dragonfruit Grapes 
+	Kiwi 	 
+Mango 
+Orange 
+Papaya 
+Pineapple 
+Strawberry 
+Watermelon 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ sort -r Hasika 
+Watermelon 
+Strawberry 
+Pineapple 
+Papaya 
+Orange 
+Mango 
+Kiwi 
+Grapes 
+Dragonfruit 
+Banana 
+Apple 
+ 
+ 
+ 
+18.	clear:  
+Completely clears the terminal. 
+$clear 
+ 
+ 
+ 
+ 
+history: 
+ 
+ Display the commands which are used previously. 
+$ history 
+1	git 
+2	git -v 
+3	pwd 
+4	ls 	 
+5	ls lrt 
+6	ls -lrt 
+7	cd Sailaja 
+8	clear 
+9	ls 	 
+10	cd .. 
+11	cd ramesh 
+12	cd Sailaja 
+13	ls 
+14	cd Linux 
+15	pwd 
+ 
+ 
+ 
+20. exit:  
+	Closes the terminal. 
+ 	 
+ 
+ 
+ 
+ 
+ 
+21.	uptime Demo:  
+It will show how long the remote server is connected to the local server. $uptime 
+ 
+Last login: Thu Apr 11 05:42:45 2024 from 183.83.227.120 ubuntu@ip-172-31-37-179:~$ uptime 
+           05:30:09 up 0 min,  1 user,  load average: 0.11, 0.03, 0.01 
+ 
+ 
+ 
+22.	uname Demo:  
+	Name of the Operating System in a server. 
+$uname 
+ 
+ubuntu@ip-172-31-37-179:~$ uname 
+Linux 
+ 
+ 
+ 
+23.	whoami Demo:  
+	User of the server name. 
+$whoami 
+ 
+ubuntu@ip-172-31-37-179:~$ whoami ubuntu 
+ 
+ 
+ 
+24. who Demo: 
+ 
+	User id with the current date with complete time stand. 
+$who 
+ 
+ubuntu@ip-172-31-37-179:~$ who 
+ubuntu   pts/0        2024-04-12 05:30 (183.83.227.120) 
+ 
+ 
+ 
+25. man Demo:  
+To get complete user manual of specific command. 
+$man 
+ 
+$man ls 
+LS(1)                           User Commands                           LS(1) 
+ 
+NAME 
+       ls - list directory contents 
+ 
+SYNOPSIS 
+       ls [OPTION]... [FILE]... 
+ 
+DESCRIPTION 
+       List  information  about the FILEs (the current directory by default).        Sort entries alphabetically if none of -cftuvSUX nor --sort is  speci‐        fied.  
+       Mandatory  arguments  to  long options are mandatory for short options        too. 
+ 
+       -a, --all               do not ignore entries starting with . 
+ 
+       -A, --almost-all               do not list implied . and .. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+26. top Demo: 
+ 
+ The top helps the remote server should not keep remote server ideally when working simultaneously.  Ctrl+C to run asusual. 
+Provides all info about users, running time servers, memory, available memory, used space. 
+	$top 	 
+top - 05:35:41 up 6 min,  1 user,  load average: 0.00, 0.00, 0.00 Tasks: 100 total,   1 running,  99 sleeping,   0 stopped,   0 zombie 
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :    904.9 total,    333.0 free,    171.7 used,    400.2 buff/cache 
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.    577.5 avail Mem 
+ 
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND 
+1	root      20   0  101848  12740   8260 S   0.0   1.4   0:01.50 systemd 
+2	root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd 
+3	root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_gp 
+4	root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_par_gp 
+5	root       0 -20       0      0      0 I   0.0   0.0   0:00.00 slub_flushwq 
+6	root       0 -20       0      0      0 I   0.0   0.0   0:00.00 netns 
+      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-eve+ 
+10	root      20   0       0      0      0 I   0.0   0.0   0:00.01 kworker/u4:0-flu+ 
+11	root       0 -20       0      0      0 I   0.0   0.0   0:00.00 mm_percpu_wq 
+12	root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_k+ 
+13	root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_trace_+ 
+14	root      20   0       0      0      0 S   0.0   0.0   0:00.04 ksoftirqd/0 
+15	root      20   0       0      0      0 I   0.0   0.0   0:00.14 rcu_sched 
+16	root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration/0 
+17	root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0 
+18	root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0 
+19	root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1 
+20	root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1      21 root      rt   0       0      0      0 S   0.0   0.0   0:00.04 migration/1 
+ 
+ 
+ 
+ 
+27. df Demo: 
+ 
+ File system using particular hard disk utilization. 
+$df 
+$df –h 
+$df –h T 
+ 
+ubuntu@ip-172-31-37-179:~$ df 
+Filesystem      1K-blocks    Used Available Use% Mounted on 
+/dev/root         7941576 2354336   5570856  30% / 
+tmpfs              463292       0    463292   0% /dev/shm tmpfs              185320     844    184476   1% /run tmpfs                5120       0      5120   0% /run/lock efivarfs              128       4       120   4% /sys/firmware/efi/efivars /dev/nvme0n1p15    106832    6186    100646   6% /boot/efi 
+tmpfs               92656       4     92652   1% /run/user/1000 ubuntu@ip-172-31-37-179:~$ 
+ 
+ubuntu@ip-172-31-37-179:~$ df -h Filesystem       Size  Used Avail Use% Mounted on /dev/root        7.6G  2.3G  5.4G  30% / tmpfs            453M     0  453M   0% /dev/shm tmpfs            181M  844K  181M   1% /run tmpfs            5.0M     0  5.0M   0% /run/lock 
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars /dev/nvme0n1p15  105M  6.1M   99M   6% /boot/efi 
+tmpfs             91M  4.0K   91M   1% /run/user/1000 
+ 
+ubuntu@ip-172-31-37-179:~$ df -hT 
+Filesystem      Type      Size  Used Avail Use% Mounted on /dev/root       ext4      7.6G  2.3G  5.4G  30% / tmpfs           tmpfs     453M     0  453M   0% /dev/shm tmpfs           tmpfs     181M  844K  181M   1% /run tmpfs           tmpfs     5.0M     0  5.0M   0% /run/lock 
+efivarfs        efivarfs  128K  3.8K  120K   4% /sys/firmware/efi/efivars /dev/nvme0n1p15 vfat      105M  6.1M   99M   6% /boot/efi tmpfs           tmpfs      91M  4.0K   91M   1% /run/user/1000 
+ 
+ 
+ 
+ 
+28. du Demo: 
+ 
+ Disk usage memory how much memory we are using. 
+$du 
+$du –h 
+$du –hs 
+ 
+ 
+ubuntu@ip-172-31-37-179:~$ du 
+8       ./.ssh 
+8       ./Dir1/Dir2 
+	16      ./Dir1 	 
+4       ./.cache 
+4       ./.config/procps 8       ./.config 96      . 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+ubuntu@ip-172-31-37-179:~$ du -h 
+8.0K    ./.ssh 
+8.0K    ./Dir1/Dir2 
+16K     ./Dir1 
+4.0K    ./.cache 
+4.0K    ./.config/procps 
+8.0K    ./.config 
+96K   
+    
+ubuntu@ip-172-31-37-179:~$ du -hs 
+96K     . 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+ 
+ 
+ chmod| change mode of file permission. 
+operators----------   + , - , =  letters--------------- r--read ,  w--write,   x--execute references------- u=owner, g= group  , o= others,  a= all 
+	$chmod u=w sample.txt 	 
+	$chmod u=r sample.txt 	 
+$chmod u+wx sample.txt 
+$chmod go-w sample.txt 
+$ chmod  674 sample.txt 
+ 
+Before chmod apply normal|-rw-rw-r-- 1 ubuntu ubuntu     0 Apr  4 13:11 sample.txt chmod u+wx sample.txt    |-rwxrw-r-- 1 ubuntu ubuntu     0 Apr  4 13:11 sample.txt chmod go-w sample.txt    |-rwxr--r-- 1 ubuntu ubuntu     0 Apr  4 13:11 sample.txt chmod 674 sample.txt    |-rw-rwxr-- 1 ubuntu ubuntu     0 Apr  4 13:11 sample.txt chmod 777 sample.txt    |-rwxrwxrwx 1 ubuntu ubuntu     0 Apr  4 13:11 sample.txt chmod 755 sample.txt    |-rwxr-xr-x 1 ubuntu ubuntu     0 Apr  4 13:11 sample.txt chmod 644 sample.txt    |-rw-r--r-- 1 ubuntu ubuntu     0 Apr  4 13:11 sample.txt 
+ 
+ 
+30. sudo Demo: 
+ Super user do helps in installing software for smooth add users. 
+To run program with the security previlages of another user. 
+ $sudo 
+$Su- superuser do!  $sudo –V  
+$sudo apt-get update 
+$sudo apt-get install zip 
+$sudo apt-get install tree 
+$sudo adduser –force Sailaja  
+$sudo groupadd Srigandham 
+$sudo groupadd –g    4096  groupname(any name) 
+ 
+ubuntu@ip-172-31-37-179:~$ sudo adduser --force Mahi Allowing use of questionable username. 
+Adding user `Mahi' ... 
+Adding new group `Mahi' (1001) ... 
+Adding new user `Mahi' (1001) with group `Mahi' ... 
+Creating home directory `/home/Mahi' ... 
+Copying files from `/etc/skel' ... 
+New password: Retype new password: 
+passwd: password updated successfully Changing the user information for Mahi 
+Enter the new value, or press ENTER for the default 
+        Full Name []: Mahi 
+        Room Number []: 234 
+        Work Phone []: 123456 
+        Home Phone []: 123 
+        Other []: 567 
+Is the information correct? [Y/n] y ubuntu@ip-172-31-37-179:~$ su Mahi Password: 
+Mahi@ip-172-31-37-179:/home/ubuntu$ whoami 
+Mahi 
+Mahi@ip-172-31-37-179:/home/ubuntu$ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+32. adduser Demo: 
+ 
+ Create new user. 
+$sudo adduser 
+ 
+$sudo adduser –force Ramesh 
+Password – Set password 
+Reset password 
+Full name 
+House 
+	 	Mobile 
+	 	Landline 
+	 	Are you sure you want to save this (Y/N) Y 
+ 
+ubuntu@ip-172-31-37-179:~$ sudo adduser --force Srigandham Allowing use of questionable username. 
+Adding user `Srigandham' ... 
+Adding new group `Srigandham' (1004) ... 
+Adding new user `Srigandham' (1004) with group `Srigandham' ... 
+Creating home directory `/home/Srigandham' ... 
+Copying files from `/etc/skel' ... 
+New password: Retype new password: passwd: password updated successfully Changing the user information for Srigandham 
+Enter the new value, or press ENTER for the default 
+        Full Name []: Srigandham 
+        Room Number []: 123 
+        Work Phone []: 456 
+        Home Phone []: 789 
+        Other []: 1234 
+Is the information correct? [Y/n] y ubuntu@ip-172-31-37-179:~$ su Srigandham Password: 
+Srigandham@ip-172-31-37-179:/home/ubuntu$ Srigandham@ip-172-31-37-179:/home/ubuntu$ exit exit 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+ 
+33. groupadd Demo: 
+ 
+ Add group in groupadd 
+$groupadd 
+ 
+ubuntu@ip-172-31-37-179:~$ sudo groupadd Hellogroup ubuntu@ip-172-31-37-179:~$ cd /etc ubuntu@ip-172-31-37-179:/etc$ pwd 
+/etc 	 ubuntu@ip-172-31-37-179:/etc$ cat group|grep Hello group Hellogroup:x:1005: ubuntu@ip-172-31-37-179:/etc$ cd /ubuntu -bash: cd: /ubuntu: No such file or directory ubuntu@ip-172-31-37-179:/etc$ cd ..  ubuntu@ip-172-31-37-179:/$ pwd 
+/ 
+ubuntu@ip-172-31-37-179:/$ cd /home/ubuntu ubuntu@ip-172-31-37-179:~$ pwd 
+/home/ubuntu ubuntu@ip-172-31-37-179:~$ sudo groupadd -g 8639 sreegroup ubuntu@ip-172-31-37-179:~$ cd /etc ubuntu@ip-172-31-37-179:/etc$ pwd 
+/etc ubuntu@ip-172-31-37-179:/etc$ cat group|grep sreegroup sreegroup:x:8639: ubuntu@ip-172-31-37-179:/etc$ 
+ 
+ 
+ 
+34. zip Demo: 
+ 
+ Can compress multiple files at time. 
+$zip 
+$unzip 
+ 
+ubuntu@ip-172-31-37-179:~/Dir1$ zip Mahi.zip File1 file2 file3 
+  adding: File1 (stored 0%)   adding: file2 (stored 0%)   adding: file3 (stored 0%) ubuntu@ip-172-31-37-179:~/Dir1$ ls -lrt 
+total 4 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file3 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file2 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 File1 -rw-rw-r-- 1 ubuntu ubuntu 436 Apr  9 13:15 Mahi.zip ubuntu@ip-172-31-37-179:~/Dir1$ mkdir Dir2 ubuntu@ip-172-31-37-179:~/Dir1$ ls –lrt b total 8 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:12 file3 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:12 file2 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:12 File1 -rw-rw-r-- 1 ubuntu ubuntu  436 Apr  9 13:15 Mahi.zip drwxrwxr-x 2 ubuntu ubuntu 4096 Apr  9 13:16 Dir2 ubuntu@ip-172-31-37-179:~/Dir1$ cp Mahi.zip Dir2 ubuntu@ip-172-31-37-179:~/Dir1$ cd Dir2 ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ ls -lrt total 4 
+-rw-rw-r-- 1 ubuntu ubuntu 436 Apr  9 13:18 Mahi.zip ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ unzip Mahi.zip 
+Archive:  Mahi.zip  extracting: File1  extracting: file2  extracting: file3 
+ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ ls -lrt total 4 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file3 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file2 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 File1 -rw-rw-r-- 1 ubuntu ubuntu 436 Apr  9 13:18 Mahi.zip ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+35. unzip Demo: 
+ 
+ To extract files which got compressed. 
+	$unzip 	 
+ 
+ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ unzip Mahi.zip 
+Archive:  Mahi.zip  extracting: File1  extracting: file2  extracting: file3 
+ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ ls -lrt total 4 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file3 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file2 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 File1 -rw-rw-r-- 1 ubuntu ubuntu 436 Apr  9 13:18 Mahi.zip 
+ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ 
+ 
+ 
+ 
+36. more Demo: 
+ 
+ Can look more data one by one. 
+$more  
+ 
+ubuntu@ip-172-31-37-179: ~more Moresample 
+ 	 
+A 
+B 
+C 
+D 
+E 
+F 	
+G 	 
+H 
+I 
+J 
+K 
+L 
+M 
+N 
+O 
+P 
+Q 
+R 
+S 
+T 
+U 
+V 
+W 
+X 
+Y 
+Z 
+1 --More--(72%) 
+ 
+ 
+ 
+ 
+37.	less Demo: 
+ 
+ Used to display less data 
+	$less  
+ 
+ubuntu@ip-172-31-37-179:~$ ls -lrt total 20 
+drwxrwxr-x 3 ubuntu ubuntu 4096 Apr  9 13:16 Dir1 -rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Ram.txt 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Raju.pdf 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Mahi1.pdf 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Mahi.txt 
+--w-rw-r-- 1 ubuntu ubuntu    5 Apr  9 13:51 Ramesh.txt 
+-rw-rw-r-- 1 ubuntu ubuntu   74 Apr 10 05:54 Moresample 
+-rw-rw-r-- 1 ubuntu ubuntu   95 Apr 10 07:25 Sam.pdf -rw-rw-r-- 1 ubuntu ubuntu   50 Apr 11 07:02 Sample.pdf ubuntu@ip-172-31-37-179:~$ less Moresample 
+		 		
+A 
+B 
+C 
+D 
+E 
+F 
+G 
+H 
+I 
+J 
+K 
+L 
+M 
+N 
+O 
+P 
+Q 
+R 
+S 
+T 
+U 
+V 
+W 
+X 
+Y 
+Z 
+1 	 
+ 	 		
+Moresample 	 	 	 	 
+ 
+___________________________________________________________________________ 
+ 
+ 
+ 
+38.	vim Demo: 
+ 
+ 
+ It is used to insert data( same like $vi command) 
+$vim 
+ 
+ubuntu@ip-172-31-37-179:~$ vim Bilvika 
+ 
+Hello this is Bilvika 
+~ 
+~ 
+~ 
+~ 
+~ 
+~ 
+~ 
+~ ubuntu@ip-172-31-37-179:~$ cat Bilvika Hello this is Bilvika 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+39. which Demo: 
+ 
+ We can find the path. 
+$which 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ ls -lrt total 6 
+drwxr-xr-x 1 DELL 197121   0 Apr  9 18:34 Docker/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:40 Dir01/ drwxr-xr-x 1 DELL 197121   0 Apr 10 20:47 Linux/ -rw-r--r-- 1 DELL 197121   0 Apr 11 21:15 File2 
+-rw-r--r-- 1 DELL 197121   0 Apr 11 21:15 File3 
+-rw-r--r-- 1 DELL 197121   0 Apr 11 21:15 File4 
+-rw-r--r-- 1 DELL 197121 125 Apr 11 22:02 Mahathi 
+-rw-r--r-- 1 DELL 197121 343 Apr 12 13:53 Ramesh 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja 
+$ which File 
+/usr/bin/File 
+ 
+ 
+________________________________________________________ 
+ 
+40. kill Demo: 
+ 
+	It will kill the running service. To kill particular unnecessary apps by giving PID(Process ID) 
+$kill 
+ 
+ubuntu@ip-172-31-37-179:~$ kill 1079 
+ 
+ 
+ 
+ 
+ 
+___________________________________________________________________________ 
+41. ps Demo: 
+ 
+	Running process in a server 
+$ps 
+ 
+ubuntu@ip-172-31-37-179:~$ ps -eaf 
+UID          PID    PPID  C STIME TTY          TIME CMD root           1       0  0 09:03 ?        00:00:01 /sbin/init root           2       0  0 09:03 ?        00:00:00 [kthreadd] root           3       2  0 09:03 ?        00:00:00 [rcu_gp] ubuntu       818     815  0 09:08 pts/0    00:00:00 -bash root        1094       2  0 09:08 ?        00:00:00 [kworker/0:0-events] root        1329       2  0 09:18 ?        00:00:00 [kworker/1:0-events] 
+ubuntu      1339     818  0 09:23 pts/0    00:00:00 ps -eaf 
+_______________________________________________ 
+42. ping Demo: 
+ 
+	To test whether the app is running. 
+$ping 
+ 
+ubuntu@ip-172-31-37-179:~$ ping google.com PING google.com (142.250.74.142) 56(84) bytes of data. 
+64 bytes from arn11s11-in-f14.1e100.net (142.250.74.142): icmp_seq=1 ttl=114 time=3.46 ms 
+64 bytes from arn11s11-in-f14.1e100.net (142.250.74.142): icmp_seq=2 ttl=114 time=3.46 ms 
+64 bytes from arn11s11-in-f14.1e100.net (142.250.74.142): icmp_seq=3 ttl=114 time=3.51 ms 
+64 bytes from arn11s11-in-f14.1e100.net (142.250.74.142): icmp_seq=4 ttl=114 time=3.51 ms 
+64 bytes from arn11s11-in-f14.1e100.net (142.250.74.142): icmp_seq=5 ttl=114 time=3.45 ms 
+ 	 
+ 
+ 
+________________________________________________________ 
+43. grep Demo: 
+ 
+	Searching and matching test pattern. 
+$grep 
+ 
+ubuntu@ip-172-31-37-179:~$ ls -lrt 
+total 24 
+drwxrwxr-x 3 ubuntu ubuntu 4096 Apr  9 13:16 Dir1 -rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Ram.txt 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Raju.pdf 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Mahi1.pdf 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Mahi.txt 
+--w-rw-r-- 1 ubuntu ubuntu    5 Apr  9 13:51 Ramesh.txt 
+-rw-rw-r-- 1 ubuntu ubuntu   74 Apr 10 05:54 Moresample 
+-rw-rw-r-- 1 ubuntu ubuntu   95 Apr 10 07:25 Sam.pdf 
+-rw-rw-r-- 1 ubuntu ubuntu   50 Apr 11 07:02 Sample.pdf -rw-rw-r-- 1 ubuntu ubuntu   22 Apr 12 09:17 Bilvika ubuntu@ip-172-31-37-179:~$ ls -lrt|grep Mahi -rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Mahi1.pdf 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:23 Mahi.txt 
+ 	 
+___________________________________________________________________________ 
+44. free Demo: 
+ To check RAM details 
+$free 
+ 
+ubuntu@ip-172-31-37-179:~$ free 
+               total        used        free      shared  buff/cache   available Mem:          926584      175876      181764         848      568944      590152 
+Swap:              0           0           0 ubuntu@ip-172-31-37-179:~$ 
+ 
+ubuntu@ip-172-31-37-179:~$ free -h 
+               total        used        free      shared  buff/cache   available Mem:           904Mi       171Mi       177Mi       0.0Ki       555Mi       576Mi 
+Swap:             0B          0B          0B 
+ubuntu@ip-172-31-37-179:~$ free -k 
+               total        used        free      shared  buff/cache   available Mem:          926584      175840      181764         848      568980      590188 
+Swap:              0           0           0 
+ubuntu@ip-172-31-37-179:~$ free -m 
+               total        used        free      shared  buff/cache   available 
+Mem:             904         171         177           0         555         576 
+Swap:              0           0           0 
+ubuntu@ip-172-31-37-179:~$ free -g 
+               total        used        free      shared  buff/cache   available 
+Mem:               0           0           0           0           0           0 
+Swap:              0           0           0 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+________________________________________________________ 
+45. nl Demo: 
+ 
+	Numbering lines in a file. 
+$nl 
+ 
+ubuntu@ip-172-31-37-179:~$ cat Sam.pdf ubuntu@ip-172-31-37-179:~$ vi Sam.pdf ubuntu@ip-172-31-37-179:~$ cat Sam.pdf  
+Hi Sam  How r you take care bye ubuntu@ip-172-31-37-179:~$ nl Sam.pdf 
+1	Hi Sam 
+2	How r you 
+3	take care 
+4	bye 
+ubuntu@ip-172-31-37-179:~$ cat -b Sam.pdf 
+1	Hi Sam 
+2	How r you 
+3	take care 
+4	bye 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+__________________________________________________________________________________________ 
+ 
+ 
+ 
+ 
+46. uniq Demo: 
+ 
+	It will eliminates duplicate lines to save time and make data analysis more efficient. 
+$uniq 
+ 	 
+ubuntu@ip-172-31-37-179:~$ cat Sam.pdf 
+Hi Sam How r you take care 
+	bye 	 
+ 
+ 
+Hello 
+Hello 
+How are  you 
+Take care 
+How are you 
+Bye 
+Bye 
+ 
+ubuntu@ip-172-31-37-179:~$ uniq Sam.pdf 
+Hi Sam How r you take care 
+bye 
+ 
+Hello 
+How are  you 
+Take care 
+How are you 
+Bye 
+ 
+ubuntu@ip-172-31-37-179:~$ ___________________________________________________________________________ 
+ 
+ 
+ 
+ 
+47. hostname Demo: 
+ Host name of the server. 
+$hostname 
+ 
+DELL@DESKTOP-U450CJ7 MINGW64 /d/Sailaja/Docker 
+$ hostname 
+DESKTOP-U450CJ7 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Linux  
+   
+$touch FileName  
+$touch File001  
+$touch File02 File03 File04 File05  
+    
+$ls  
+$ls -lrt  
+$rm File04  
+   
+$echo "This is Sailaja">>SailajaFile  
+$cat SailajaFile  
+$vi File06  
+Press I for insertmode  
+Add some data in File06  
+Press ESC   
+:wq  
+$cat File06  
+   
+   
+$mkdir Dirname  
+$mkdir Ramesh  
+$ mkdir Dir1 Dir2 Dir3 Dir4 Dir5  
+$cd Ramesh  
+$cd ..  
+$rmdir Ramesh  
+   
+  
+ 
+   
+Scenario: 001 
+	 	Example for tree structure  for both Files and Directories.  
+   
+ 
+Hyderabad(dir)  
+                Safilguda(dir)   
+                               Sailaja'sHouse(dir)  
+                                                        Hall(dir)  
+                                                                TV(File)  
+Chair(File)  
+  Kitchen(dir)  Gas(File)  
+Dish(File)  
+  MasterBedroom(dir)  
+Cot(File)  
+AC(File)  
+  Washarea(dir)  
+Tap(File)  
+Liquid(File)  
+   
+Ex:  
+  mkdir Hyderabad  
+  ls  
+  cd Hyderabad    pwd    mkdir Safilguda  
+  ls  
+  pwd    cd Safilguda    pwd  
+  mkdir SailajaHouse  
+  ls  
+  cd SailajaHouse    pwd  
+  mkdir Hall Kitchen Materbedroom Washarea    ls  
+  cd Hall    touch TV Chair  
+  ls  
+  pwd    cd ..    pwd    cd Kitchen  
+  touch Gas Dish  
+  ls    cd ..  
+  cd Masterbedroom  
+  ls -lrt  
+  pwd    cd Masterbedroom  
+  pwd    cd Washarea   touch Tap Liquid   cd ..   pwd   cd Masterbedroom  
+ ls -lrt  
+cd Materbedroom  touch Cot AC  
+  
+ 
+________________________________________________________________ LINUX COMMANDS 
+   
+$ls  
+List of Files 
+ 
+$ls -lrt  
+List of Files with timestand under rootlevel 
+ 
+$touch File01 File02 File03 
+Creating  File01 File02 File03 (at a time)  
+ 
+$echo "This is File02">>File02  
+	 	 	Adding text to File02 
+  
+$cat File02  
+	 	View text contained in File02 
+ 
+$echo "This is a newfile">File02  
+	 	Adding text to File02 
+ 
+$cat File02 
+	 	View text contained in File02 
+ 
+  
+$rm File03 
+	 	Remove File03 
+  
+$mkdir Dir01 Dir02  
+	 	Make Dir01 Dir02 
+ 
+$cd Dir01  
+	 	Change Directory to Dir01 
+ 
+$cd 
+	 	Change Directory 
+ 
+$cd Dir01/Dir02/Dir03 
+  
+$cd ../../.. 
+	 	Move directly from Dir03 to Dir01 
+  
+$rmdir Dir02  Remove Dir02 
+ 
+$clear 
+To clear the Screen 
+  
+$pwd  
+	 	Present Working Directory 
+ 
+$history  
+$date  
+  
+ 
+ 
+Date: 04/04/2024 
+1.	$pwd 
+2.	$ls 
+3.	$touch 
+4.	$echo 
+5.	$cat 
+6.	$vi 
+7.	$rm 
+8.	$mkdir 
+9.	$cd 
+10.	$rmdir 
+11.	$cp                                               $cp –r 
+Copy File or Directory 
+12.	$mv 	 
+Move or Rename File & Directory 
+ 
+13.	$wc                          $wc –l            $wc –w             $wc  -m 
+	Word Count 	 	Lines 	 	Words Total Characters 
+ 
+14.	$head                                                          $head –n 4  
+	Default give top 10 lines in file    	Give top 4 lines in file 
+  
+15.	$tail                                                               $tail –n 4 
+Default give bottom 10 lines in file   Give bottom 4 lines in file  
+16.	$comm 
+Commen 
+17.	$sort                                                                         $sort –r 
+               Sort the characters in ascending order       
+           $sort –r 
+              Sort the characters in ascending order 
+18.	$clear 
+To clear screen 
+19.	$history 
+To view the commands used in history in terminal 
+20.	$exit 
+Exit the terminal 
+ 
+ 
+ 
+ 
+ 
+ 
+Example: 
+cd Dir01-------move to Dir01 dir 
+   	 
+cd Dir1--------move to Dir1 dir 
+ 
+pwd----------Present working dir 
+ 
+ls------------List of files & Dir 
+ 
+cd .. --------move to previous dir 
+ 
+mkdir Dir1/Dirsample------make Dir Dir1 in that Dirsample Dir 
+ 
+cd Dir1-------- move to Dir1 dir 
+ ls cd .. 
+ 
+mkdir Dir1/Dirsample/Demodir-----make Dir1 under that Dirsample under that Demodir 
+ 
+cd Dir1 
+ 
+cd Dirsample 
+ 
+pwd 
+ ls 
+ 
+clear 
+ 
+cd ../.. -------------Move to directly to Linux Dir 
+ 
+mkdir Dir1/Dir2/Dir3--------Making Dir 
+ 
+mkdir -p Dir1/Dir2/Dir3----------Giving permission to make Dir 
+ ls cd Dir1/Dir2/Dir3 
+ 
+pwd 
+ 
+ 
+Date: 05/04/2024  
+ 
+ 
+21.	$uptime 
+------- 
+22.	$uname 
+-------OS of the server 
+23.	$whoami 
+------User of the server name 
+24.	$who 
+------------User id with the current date with complete time stand 
+25.	$man 
+-----------To get complete user manual of specific command 
+26.	$top 
+------------Lock without leaving ideally, Ctrl+C to run asusual 
+Provides all info about users, running time servers, memory, available memory, used space. 
+27.	$df 
+-------------Report disk space usage of file system df –h: human readable it will show size  df –hT: type of file 
+28.	$du 
+-------------Disk  usage, how much memory got used du –h: with bytes 
+du –hs: On an average space 
+29.	$chmode 
+--------Change mode for file, allows permission 
+30.	$sudo 
+-------------Helpful to install softwares, permission, safezone 
+31.	$su 
+32.	$adduser 	 
+Ex:sailaja@ip-172-31:/home/Ubuntu/sailaja$ 
+33.	$groupadd 
+------------ 
+34.	$zip 
+35.	$unzip 36. $more 
+37.	$less 
+38.	$vim 
+39.	$which 40. $kill 
+41.	$ps 
+42.	$ping 
+43.	$grep 
+--------Find out word by searching the content in history  
+44.	$yum 
+45.	$apt 
+46.	$wged 
+47.	$free 
+-----------Total memory, how much we are using free –h: mi space free –k: KB free –m: MB free –g: GB 
+48.	$fine 
+49.	$diff 
+ 
+Date:08/04/2024 
+ 
+34.	$zip 	 
+$zip sample.zip  file1 file2 file3----compressing file 
+  
+35.	$unzip 
+$cp sample.zip dir2 
+$cd dir02 
+$ls –lrt 
+$unzip sample.zip 
+36.	$more 
+-------Used to display more data at a time 
+37.	$less 
+------- Used to display less data  
+38.	$vim 
+--------It is used to insert data( same like $vi command) 
+39.	$which 
+--------Which path we are in 
+EX: /usr/bin/docker 
+|-----pipe-----at a time 
+$ls –lrt|grep docker-----it will show all the files used with docker 
+40.	$kill 
+---------To uninstall or kill particular unnecessary apps which are installing by giving PID(Process ID) 
+41.	$ps 
+---------Process Id’s 
+$ps –eaf: Total running apps in a particular server 
+42.	$ping 
+----------To test whether the app is running  
+43.	$grep 
+-----------To get particular command used in history 
+44.	$yum 
+45.	$apt 
+46.	$wget 
+47.	$free 
+----------Total memory, how much we are using 
+$free –h: mi,   $free –k: kilobyte  $file –m: megabyte   free –g: gigabyte 
+48.	$find 
+ 
+AWS server/ cloud Server/remote server we can connect with ssh key (source) It can be connected to many local machines. 
+ 
+ 
+ 
+ 
+ 
+ 
+DATE:09/04/2024 
+ 	 
+ZIP/UNZIP DEMO 
+ubuntu@ip-172-31-37-179:~/Dir1$ zip Mahi.zip File1 file2 file3 
+  adding: File1 (stored 0%)   adding: file2 (stored 0%)   adding: file3 (stored 0%) ubuntu@ip-172-31-37-179:~/Dir1$ ls -lrt 
+total 4 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file3 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file2 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 File1 -rw-rw-r-- 1 ubuntu ubuntu 436 Apr  9 13:15 Mahi.zip ubuntu@ip-172-31-37-179:~/Dir1$ mkdir Dir2 ubuntu@ip-172-31-37-179:~/Dir1$ ls -lrtb total 8 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:12 file3 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:12 file2 
+-rw-rw-r-- 1 ubuntu ubuntu    0 Apr  9 13:12 File1 -rw-rw-r-- 1 ubuntu ubuntu  436 Apr  9 13:15 Mahi.zip drwxrwxr-x 2 ubuntu ubuntu 4096 Apr  9 13:16 Dir2 ubuntu@ip-172-31-37-179:~/Dir1$ cp Mahi.zip cp: missing destination file operand after 'Mahi.zip' Try 'cp --help' for more information. 
+ubuntu@ip-172-31-37-179:~/Dir1$ cp Mahi.zip Dir2 ubuntu@ip-172-31-37-179:~/Dir1$ cd Dir2 ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ ls -lrt 
+total 4 
+-rw-rw-r-- 1 ubuntu ubuntu 436 Apr  9 13:18 Mahi.zip ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ unzip Mahi.zip 
+Archive:  Mahi.zip  extracting: File1  extracting: file2  extracting: file3 
+ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ ls -lrt total 4 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file3 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 file2 
+-rw-rw-r-- 1 ubuntu ubuntu   0 Apr  9 13:12 File1 -rw-rw-r-- 1 ubuntu ubuntu 436 Apr  9 13:18 Mahi.zip 
+ubuntu@ip-172-31-37-179:~/Dir1/Dir2$ 
+ 
+ 
+ 
+30. Sudo : 
+Su- superuser do!  
+To run program with the security previlages of another user. 
+$sudo –V  
+$sudo apt-get update 
+$sudo apt-get install zip 
+$sudo apt-get install tree 
+$sudo adduser –force Sailaja  
+$sudo groupadd Srigandham 
+$sudo groupadd –g    4096  groupname(any name) 
+ubuntu@ip-172-31-37-179:~$ sudo adduser --force Mahi Allowing use of questionable username. 
+Adding user `Mahi' ... 
+Adding new group `Mahi' (1001) ... 
+Adding new user `Mahi' (1001) with group `Mahi' ... 
+Creating home directory `/home/Mahi' ... 
+Copying files from `/etc/skel' ... 
+New password: Retype new password: passwd: password updated successfully Changing the user information for Mahi 
+Enter the new value, or press ENTER for the default 
+        Full Name []: Mahi 
+        Room Number []: 234 
+        Work Phone []: 123456 
+        Home Phone []: 123 
+        Other []: 567 
+Is the information correct? [Y/n] y ubuntu@ip-172-31-37-179:~$ su Mahi Password: 
+Mahi@ip-172-31-37-179:/home/ubuntu$ whoami 
+Mahi 
+Mahi@ip-172-31-37-179:/home/ubuntu$ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+• Date:10/04/2024 
+ 
+Free Demo 
+ 
+ubuntu@ip-172-31-37-179:~$ free 
+               total        used        free      shared  buff/cache   available Mem:          926572      170892      120328         860      635352      592692 
+Swap:              0           0           0 
+ubuntu@ip-172-31-37-179:~$ free -h 
+               total        used        free      shared  buff/cache   available Mem:           904Mi       166Mi       117Mi       0.0Ki       620Mi       578Mi 
+Swap:             0B          0B          0B 
+ubuntu@ip-172-31-37-179:~$ free -g 
+               total        used        free      shared  buff/cache   available 
+Mem:               0           0           0           0           0           0 
+Swap:              0           0           0 
+ubuntu@ip-172-31-37-179:~$ free -m 
+               total        used        free      shared  buff/cache   available 
+Mem:             904         166         117           0         620         578 
+Swap:              0           0           0 
+ubuntu@ip-172-31-37-179:~$ free -k 
+               total        used        free      shared  buff/cache   available Mem:          926572      170892      120328         860      635352      592692 
+Swap:              0           0           0 ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+$su : 
+ 
+ubuntu@ip-172-31-37-179:~$ su Mahi Password: 
+Mahi@ip-172-31-37-179:/home/ubuntu$ 
+ 
+ 
+ 
+ 
+ 
+SUDO ADDUSER  
+ 
+$sudo adduser –force Ramesh 
+Password – Set password 
+Reset password 
+Full name 
+House 
+	 	Mobile 
+	 	Landline 
+	 	Are you sure you want to save this (Y/N) Y 
+ 
+ubuntu@ip-172-31-37-179:~$ sudo adduser --force Srigandham Allowing use of questionable username. 
+Adding user `Srigandham' ... 
+Adding new group `Srigandham' (1004) ... Adding new user `Srigandham' (1004) with group `Srigandham' ... 
+Creating home directory `/home/Srigandham' ... 
+Copying files from `/etc/skel' ... 
+New password: Retype new password: passwd: password updated successfully Changing the user information for Srigandham 
+Enter the new value, or press ENTER for the default 
+        Full Name []: Srigandham 
+        Room Number []: 123 
+        Work Phone []: 456 
+        Home Phone []: 789 
+        Other []: 1234 
+Is the information correct? [Y/n] y ubuntu@ip-172-31-37-179:~$ su Srigandham Password: 
+Srigandham@ip-172-31-37-179:/home/ubuntu$ Srigandham@ip-172-31-37-179:/home/ubuntu$ exit exit 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+ 
+ 
+• We can find User details it /etc/group 
+ 
+ubuntu@ip-172-31-37-179:~$ pwd 
+/home/ubuntu ubuntu@ip-172-31-37-179:~$ cd /etc 
+ubuntu@ip-172-31-37-179:/etc$ pwd 
+/etc ubuntu@ip-172-31-37-179:/etc$ ls -lrt|grep group -rw-r--r-- 1 root root        907 Apr 10 05:28 group- -rw-r--r-- 1 root root        926 Apr 10 06:09 group ubuntu@ip-172-31-37-179:/etc$ cat group|grep Srigandham Srigandham:x:1004: ubuntu@ip-172-31-37-179:/etc$ 
+ubuntu@ip-172-31-37-179:/etc$ pwd 
+/etc ubuntu@ip-172-31-37-179:/etc$ cd .. ubuntu@ip-172-31-37-179:/$ pwd 
+/ 
+ubuntu@ip-172-31-37-179:/$ ls -lrt|grep home drwxr-xr-x   7 root root  4096 Apr 10 06:09 home ubuntu@ip-172-31-37-179:/$ cd /home ubuntu@ip-172-31-37-179:/home$ pwd 
+/home 
+ubuntu@ip-172-31-37-179:/home$ ls -lrt|grep ubuntu drwxr-x--- 6 ubuntu     ubuntu     4096 Apr 10 05:56 ubuntu ubuntu@ip-172-31-37-179:/home$ cd ubuntu ubuntu@ip-172-31-37-179:~$ pwd 
+/home/ubuntu ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+ubuntu@ip-172-31-37-179:~$ pwd 
+/home/ubuntu ubuntu@ip-172-31-37-179:~$ cd ../.. ubuntu@ip-172-31-37-179:/$ pwd 
+/ 
+ubuntu@ip-172-31-37-179:/$ ls -lrt drwxr-xr-x   7 root root  4096 Apr 10 06:09 home drwxr-xr-x  93 root root  4096 Apr 10 06:09 etc ubuntu@ip-172-31-37-179:/$ 
+ 
+drwxr-xr-x  93 root root  4096 Apr 10 06:09 etc ubuntu@ip-172-31-37-179:/$ cd etc 
+ubuntu@ip-172-31-37-179:/etc$ pwd 
+/etc 
+ubuntu@ip-172-31-37-179:/etc$ ls -lrt 
+total 856 
+-rw-r--r-- 1 root root        926 Apr 10 06:09 group ubuntu@ip-172-31-37-179:/etc$ ubuntu@ip-172-31-37-179:/etc$ cat group|grep Srigandham Srigandham:x:1004: 
+ubuntu@ip-172-31-37-179:/etc$ 
+ 
+ 
+/-----Root directory | etc directory |group file |userdetails 
+/-----root dir |home dir |Ubuntu dir  etc 
+home 
+ 
+ 
+ 
+ 
+ 
+ 
+groupadd: 
+ 
+ubuntu@ip-172-31-37-179:~$ sudo groupadd Hellogroup ubuntu@ip-172-31-37-179:~$ cd /etc 
+ubuntu@ip-172-31-37-179:/etc$ pwd 
+/etc ubuntu@ip-172-31-37-179:/etc$ cat group|grep Hello group Hellogroup:x:1005: ubuntu@ip-172-31-37-179:/etc$ cd /ubuntu -bash: cd: /ubuntu: No such file or directory ubuntu@ip-172-31-37-179:/etc$ cd .. ubuntu@ip-172-31-37-179:/$ pwd 
+/ 
+ubuntu@ip-172-31-37-179:/$ cd /home/ubuntu ubuntu@ip-172-31-37-179:~$ pwd 
+/home/ubuntu 
+ubuntu@ip-172-31-37-179:~$ sudo groupadd -g 8639 sreegroup ubuntu@ip-172-31-37-179:~$ cd /etc 
+ubuntu@ip-172-31-37-179:/etc$ pwd 
+/etc ubuntu@ip-172-31-37-179:/etc$ cat group|grep sreegroup sreegroup:x:8639: 
+ubuntu@ip-172-31-37-179:/etc$ 
+ 
+ 
+  
+ 
+nl demo: 
+ 
+ubuntu@ip-172-31-37-179:~$ cat Sam.pdf ubuntu@ip-172-31-37-179:~$ vi Sam.pdf ubuntu@ip-172-31-37-179:~$ cat Sam.pdf 
+Hi Sam How r you take care bye 
+ubuntu@ip-172-31-37-179:~$ nl Sam.pdf 
+1	Hi Sam 
+2	How r you 
+3	take care 
+4	bye 
+ubuntu@ip-172-31-37-179:~$ cat -b Sam.pdf 
+1	Hi Sam 
+2	How r you 
+3	take care 
+4	bye 
+ubuntu@ip-172-31-37-179:~$ 
+ uniq Demo: 
+ 
+ubuntu@ip-172-31-37-179:~$ cat Sam.pdf 
+Hi Sam How r you take care 
+	bye 	 
+ 
+ 
+Hello 
+Hello 
+How are  you 
+Take care 
+How are you 
+Bye 
+Bye 
+ 
+ubuntu@ip-172-31-37-179:~$ uniq Sam.pdf 
+Hi Sam How r you take care bye 
+ 
+Hello 
+How are  you 
+Take care 
+How are you 
+Bye 
+ 
+ubuntu@ip-172-31-37-179:~$ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+01.	Initial requirement 
+02.	Tool training 
+03.	Tool practice 
+04.	Cross check 
+05.	Document preparation and submission 
+06.	Tool document 
+07.	Tool Interview questions 
+08.	Written test 
+09.	Interview 
+10.	Progress report 
+ 
+ 
+ 
+•	AWS 
+ 
+•	Cloud service 
+•	Create virtual machine/ remote server/ machine/ server/ node/ instance 
+•	To connect local machines/ system 
+•	To store data 
+•	To secure and future purpose  
+•	Add more data, retrieve data, transfer data and delete data. 
+ 	 
+ 
+ 
+                               
+ 
+ 
+ 
+ 
+ 	 	 	 	 	 
+
